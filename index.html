@@ -12,7 +12,7 @@ html{scroll-behavior:smooth;scroll-padding-top:calc(80px + env(safe-area-inset-t
 body{background:var(--bg);color:var(--text);font:17px/1.7 system-ui,"Segoe UI",sans-serif}
 header{position:sticky;top:env(safe-area-inset-top,0);background:var(--bg);z-index:11}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0);background:var(--bg);z-index:12}
-nav,section{max-width:1100px;margin:auto;padding:20px 24px}
+nav,section,footer{max-width:1100px;margin:auto;padding:20px 24px}
 nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
 nav b{color:var(--blue);font-size:1.3rem}
 nav div{display:flex;flex-wrap:wrap;gap:8px 28px}
@@ -144,6 +144,7 @@ input,textarea{display:block;width:100%;font:inherit;padding:10px;border:1px sol
 </form>
 </section>
 </main>
+<footer><p>© 2026 Shalini</p></footer>
 <script id="reveal">
 if(window.IntersectionObserver&&!matchMedia("(prefers-reduced-motion: reduce)").matches){const o=new IntersectionObserver(es=>{let n=0;es.forEach(e=>{if(!e.isIntersecting)return;o.unobserve(e.target);e.target.animate([{opacity:0,transform:"translateY(30px)"},{opacity:1,transform:"none"}],{duration:700,delay:n++*150,easing:"ease-out",fill:"backwards"});e.target.style.opacity=1})});document.querySelectorAll(".hero>*,section>h2,section>h3,section>p,.card").forEach(el=>{el.style.opacity=0;o.observe(el)})}
 </script>
